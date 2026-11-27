@@ -25,6 +25,8 @@ biobb_wf_cmip/docs/notebooks/
 biobb_wf_cmip/html/biobb_wf_cmip.web.ipynb
 *.old.ipynb
 *.bk.ipynb
+*.dx
+biobb_wf_cmip/notebooks/Files/boxed_*.pdb
 
 # MACOSX
 .DS_Store
